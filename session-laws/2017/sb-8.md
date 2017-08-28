@@ -1,4 +1,4 @@
-# SB 8 (2017) - Enacts provisions relating to transportation
+# SB 8 (2017)
 
 FIRST REGULAR SESSION
 [TRULY AGREED TO AND FINALLY PASSED]
