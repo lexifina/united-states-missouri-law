@@ -1,0 +1,63 @@
+# 19 CSR 90-2 — Chapter 2: Participating Pharmacies
+
+CODE OF STATE REGULATIONS 1JOHN R. ASHCROFT (7/31/18)
+Rules of
+Department of Health and
+Senior Services
+Division 90—Missouri Senior Rx Program
+Chapter 2—Participating Pharmacies
+Title Page
+19 CSR 90-2.010 Definitions (Rescinded August 30, 2018)..................................................3
+19 CSR 90-2.020 Eligibility and Application Process (Rescinded August 30, 2018) ....................3
+19 CSR 90-2.030 Responsibilities of Enrolled Participating Pharmacies
+(Rescinded August 30, 2018) ...............................................................3
+19 CSR 90-2.040 Termination or Suspension from the Program (Rescinded August 30, 2018) .......3
+19 CSR 90-2.050 Appeal Process (Rescinded August 30, 2018) ............................................3
+
+Title 19—DEP ARTMENT OF
+HEALTH AND SENIOR SERVICES
+Division 90—Missouri Senior Rx Program
+Chapter 2—Participating Pharmacies
+19 CSR 90-2.010 Definitions
+(Rescinded August 30, 2018)
+AUTHORITY: section 208.553.3(5), RSMo
+Supp. 2001. Emergency rule filed Jan. 16,
+2002, effective March 1, 2002, expired Aug.
+27, 2002. Original rule filed Jan. 16, 2002,
+effective Aug. 30, 2002. Rescinded: Filed
+Jan. 5, 2018, effective Aug. 30, 2018.
+19 CSR 90-2.020 Eligibility and Application Process
+(Rescinded August 30, 2018)
+AUTHORITY: section 208.553.3(5), RSMo
+Supp. 2001. Emergency rule filed Jan. 16,
+2002, effective March 1, 2002, expired Aug.
+27, 2002. Original rule filed Jan. 16, 2002,
+effective Aug. 30, 2002. Rescinded: Filed
+Jan. 5, 2018, effective Aug. 30, 2018.
+19 CSR 90-2.030 Responsibilities of
+Enrolled Participating Pharmacies
+(Rescinded August 30, 2018)
+AUTHORITY: section 208.553.3(5), RSMo
+Supp. 2001. Emergency rule filed Jan. 16,
+2002, effective March 1, 2002, expired Aug.
+27, 2002. Original rule filed Jan. 16, 2002,
+effective Aug. 30, 2002. Rescinded: Filed
+Jan. 5, 2018, effective Aug. 30, 2018.
+19 CSR 90-2.040 Termination or Suspension from the Program
+(Rescinded August 30, 2018)
+AUTHORITY: section 208.553.3(5), RSMo
+Supp. 2001. Emergency rule filed Jan. 16,
+2002, effective March 1, 2002, expired Aug.
+27, 2002. Original rule filed Jan. 16, 2002,
+effective Aug. 30, 2002. Rescinded: Filed
+Jan. 5, 2018, effective Aug. 30, 2018.
+19 CSR 90-2.050 Appeal Process
+(Rescinded August 30, 2018)
+AUTHORITY: section 208.553.3(5), RSMo
+Supp. 2001. Emergency rule filed Jan. 16,
+2002, effective March 1, 2002, expired Aug.
+27, 2002. Original rule filed Jan. 16, 2002,
+effective Aug. 30, 2002. Rescinded: Filed
+Jan. 5, 2018, effective Aug. 30, 2018.
+CODE OF STATE REGULATIONS 3JOHN R. ASHCROFT (7/31/18)
+Chapter 2—Participating Pharmacies 19 CSR 90-2
