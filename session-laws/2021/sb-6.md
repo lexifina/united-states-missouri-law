@@ -1,4 +1,4 @@
-# SB 6 (2021)
+# SB 6 (2021) - Enacts provisions relating to insurance
 
 EXPLANATION-Matter enclosed in bold-faced brackets [thus] in this bill is not enacted 
 and is intended to be omitted in the law. 
