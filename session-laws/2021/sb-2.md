@@ -1,4 +1,4 @@
-# SB 2 (2021) - Modifies provisions relating to the Missouri Works program
+# SB 2 (2021)
 
 FIRST REGULAR SESSION 
 [CORRECTED] 
